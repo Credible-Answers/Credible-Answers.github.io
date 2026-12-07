@@ -1,7 +1,8 @@
 :root{
   --bg:#f7f6f2;--surface:#fff;--border:#e2e0d8;
   --text:#1a1a18;--muted:#6b6860;
-  --accent:#1a4a3a;--accent-light:#e8f0ec;--accent-border:#c3d9ce;
+  --cover-blue:#2b7fbb;--cover-yellow:#f5dc8a;
+  --accent:#205a80;--accent-light:#e8f2f8;--accent-border:#c1d9e8;
   --accent2:#c8400a;
   --serif:'DM Serif Display',serif;
   --mono:'DM Mono',monospace;
@@ -18,8 +19,8 @@ nav{position:sticky;top:0;z-index:200;background:rgba(247,246,242,.93);backdrop-
 .nav-links{display:flex;gap:1.4rem;list-style:none;align-items:center;flex-wrap:wrap}
 .nav-links a{text-decoration:none;color:var(--muted);font-size:.85rem;font-weight:500;transition:color .2s}
 .nav-links a:hover,.nav-links a.current{color:var(--text)}
-.btn-nav{background:var(--accent);color:#fff!important;padding:.38rem .95rem;border-radius:4px;font-size:.8rem!important;font-weight:600!important}
-.btn-nav:hover{opacity:.85}
+.btn-nav{background:var(--cover-blue);color:#fff!important;padding:.38rem .95rem;border-radius:4px;font-size:.8rem!important;font-weight:600!important}
+.btn-nav:hover{background:var(--accent);opacity:.85}
 
 /* HERO */
 .hero{max-width:860px;margin:0 auto;padding:6rem 2rem 3.5rem;text-align:center;animation:fadeUp .7s ease both}
@@ -127,8 +128,10 @@ footer img{height:56px;width:auto;flex-shrink:0}
 .hero.landing{padding:6.5rem 2rem 2rem}
 .hero.landing p{margin:0 auto 2.75rem}
 .actions{display:flex;justify-content:center;flex-wrap:wrap;gap:.75rem;max-width:1160px;margin:0 auto;padding:0 2rem 7rem;animation:fadeUp .7s .1s ease both}
-.act{display:flex;align-items:center;justify-content:center;gap:.5rem;min-height:54px;min-width:150px;padding:.8rem 1.4rem;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:#fff;text-decoration:none;font-weight:600;font-size:.9rem;line-height:1.25;text-align:center;white-space:nowrap;box-shadow:0 1px 2px rgba(26,26,24,.06);transition:background .2s,box-shadow .2s,transform .15s}
-.act:hover{background:#143a2e;box-shadow:0 8px 20px -10px rgba(26,74,58,.6);transform:translateY(-2px)}
+.act{display:flex;align-items:center;justify-content:center;gap:.5rem;min-height:54px;min-width:150px;padding:.8rem 1.4rem;border-radius:8px;border:1px solid var(--cover-blue);background:var(--cover-blue);color:#fff;text-decoration:none;font-weight:600;font-size:.9rem;line-height:1.25;text-align:center;white-space:nowrap;box-shadow:0 1px 2px rgba(26,26,24,.06);transition:background .2s,box-shadow .2s,transform .15s}
+.act:hover{background:#205a80;box-shadow:0 8px 20px -10px rgba(32,90,128,.6);transform:translateY(-2px)}
+.actions .act[href$="/Which-Difference-in-Differences-estimator-should-I-use/"]{background:var(--accent);border-color:var(--accent);color:var(--cover-yellow)}
+.actions .act[href$="/Which-Difference-in-Differences-estimator-should-I-use/"]:hover{background:#194965}
 .act.soon{opacity:.55;box-shadow:none;pointer-events:none}
 .act .tag{font-family:var(--mono);font-size:.6rem;letter-spacing:.06em;text-transform:uppercase;background:rgba(255,255,255,.18);color:#fff;padding:.12rem .45rem;border-radius:100px}
 @media(max-width:1100px){.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:620px}.actions .act:first-child{grid-column:1/-1}}

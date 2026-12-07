@@ -1,0 +1,21 @@
+# Credible Answers
+
+> Open-source econometrics resources for modern difference-in-differences (DiD), including methods, statistical software, tutorials and a textbook.
+
+Credible Answers is associated with research by Clément de Chaisemartin and Xavier D'Haultfoeuille and the ERC REALLYCREDIBLE team. Choose a method based on its assumptions and the observed research design; competing estimators can be appropriate.
+
+## Main resources
+
+- [Home](https://credible-answers.github.io/): Overview of methods, software, tutorials, textbook and team.
+- [Which difference-in-differences estimator should I use?](https://credible-answers.github.io/Which-Difference-in-Differences-estimator-should-I-use/): Estimator-selection guide.
+- [DiD software packages](https://credible-answers.github.io/packages.html): Implementations, instructions and references across Stata, R, Python and Julia (language availability varies by estimator).
+- [did_multiplegt_dyn tutorial](https://credible-answers.github.io/did_multiplegt_dyn_tutorial/): Event-study difference-in-differences, staggered first switches and dynamic effects.
+- [Event-study collection](https://credible-answers.github.io/evstplot/): Examples and tools for event studies.
+- [DiD book](https://press.princeton.edu/books/paperback/9780691264189/causal-inference-with-differences-in-differences): *Causal Inference with Differences-in-Differences*, by Clément de Chaisemartin and Xavier D'Haultfoeuille.
+- [Book coding solutions](https://credible-answers.github.io/did_book/): Companion coding resources.
+- [Team](https://credible-answers.github.io/team.html): Researchers behind Credible Answers.
+- [GitHub](https://github.com/Credible-Answers): Public software repositories.
+
+## Notes
+
+This file is a supplementary text index. For actual methodological claims, consult the linked references and full package documentation. No single difference-in-differences estimator is appropriate for every design.
